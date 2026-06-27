@@ -1,0 +1,680 @@
+/* ==========================================================================
+   Advance Order Table — Admin Styles
+   ========================================================================== */
+
+/* Wrap
+   ========================================================================== */
+.aot-wrap .wp-heading-inline .dashicons {
+	font-size: 26px;
+	width: 26px;
+	height: 26px;
+	vertical-align: middle;
+	margin-right: 6px;
+	color: #2271b1;
+}
+
+/* Stats Bar
+   ========================================================================== */
+.aot-stats-bar {
+	display: flex;
+	gap: 16px;
+	margin: 20px 0;
+	flex-wrap: wrap;
+}
+
+.aot-stat {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #2271b1;
+	border-radius: 4px;
+	padding: 16px 24px;
+	min-width: 160px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.aot-stat-success { border-left-color: #00a32a; }
+.aot-stat-danger  { border-left-color: #d63638; }
+.aot-stat-warning { border-left-color: #dba617; }
+.aot-stat-info    { border-left-color: #72aee6; }
+
+.aot-stat-number {
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1;
+	color: #1d2327;
+}
+
+.aot-stat-label {
+	font-size: 12px;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* Filter Bar
+   ========================================================================== */
+.aot-filter-form {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin: 16px 0;
+}
+
+.aot-filter-row {
+	display: flex;
+	gap: 16px;
+	align-items: flex-end;
+	flex-wrap: wrap;
+}
+
+.aot-filter-group {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.aot-filter-group label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.4px;
+}
+
+.aot-filter-group select,
+.aot-filter-group input[type="date"],
+.aot-filter-group input[type="text"],
+.aot-filter-group input[type="number"] {
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	padding: 6px 10px;
+	font-size: 13px;
+	min-width: 130px;
+}
+
+.aot-filter-search { flex: 1; min-width: 220px; }
+.aot-filter-search input { width: 100%; }
+
+.aot-filter-actions {
+	display: flex;
+	gap: 8px;
+	align-items: flex-end;
+	padding-bottom: 0;
+}
+
+/* Table Styles
+   ========================================================================== */
+.aot-orders-table .col-order   { width: 110px; }
+.aot-orders-table .col-date    { width: 130px; }
+.aot-orders-table .col-status  { width: 100px; }
+.aot-orders-table .col-total   { width: 90px; }
+.aot-orders-table .col-payment { width: 120px; }
+.aot-orders-table .col-backup  { width: 140px; }
+.aot-orders-table .col-actions { width: 130px; }
+
+.aot-logs-table .col-id     { width: 50px; }
+.aot-logs-table .col-order  { width: 90px; }
+.aot-logs-table .col-action { width: 130px; }
+.aot-logs-table .col-role   { width: 130px; }
+.aot-logs-table .col-ip     { width: 120px; }
+.aot-logs-table .col-date   { width: 140px; }
+
+.aot-row-deleted { background-color: #fef7f7 !important; }
+.aot-row-blocked { background-color: #fef3cd !important; }
+
+.aot-no-results {
+	text-align: center;
+	padding: 40px 20px !important;
+	color: #646970;
+	font-style: italic;
+}
+
+.aot-email { color: #2271b1; font-size: 12px; }
+.aot-order-id { color: #8c8f94; }
+.aot-deleted-by { color: #d63638; display: block; margin-top: 3px; }
+.aot-muted { color: #8c8f94; }
+
+/* Status Tags
+   ========================================================================== */
+.aot-status {
+	display: inline-block;
+	padding: 3px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.4px;
+	background: #f0f0f1;
+	color: #1d2327;
+}
+
+.aot-status-completed  { background: #d7f7c2; color: #1a7a1a; }
+.aot-status-processing { background: #e0f0fb; color: #0a6b9a; }
+.aot-status-pending    { background: #fff3cd; color: #826200; }
+.aot-status-on-hold    { background: #fce4d6; color: #8a3c00; }
+.aot-status-cancelled  { background: #f5e0e0; color: #8a1c1c; }
+.aot-status-refunded   { background: #f0e0f5; color: #6a2082; }
+.aot-status-failed     { background: #f5e0e0; color: #8a1c1c; }
+
+.aot-tag {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.aot-tag-active  { background: #d7f7c2; color: #1a7a1a; }
+.aot-tag-deleted { background: #f5e0e0; color: #8a1c1c; }
+.aot-tag-trash   { background: #fce4d6; color: #8a3c00; }
+.aot-tag-blocked { background: #fff3cd; color: #826200; }
+.aot-tag-info    { background: #e0f0fb; color: #0a6b9a; }
+
+.aot-deleted-badge {
+	background: #d63638;
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	padding: 2px 6px;
+	border-radius: 3px;
+	text-transform: uppercase;
+	margin-right: 4px;
+}
+
+/* Pagination
+   ========================================================================== */
+.aot-pagination {
+	margin-top: 12px;
+	text-align: right;
+}
+.aot-pagination .tablenav-pages {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+}
+.aot-pagination .displaying-num {
+	color: #646970;
+	font-size: 13px;
+}
+.aot-pagination .paging-input {
+	padding: 0 8px;
+	color: #1d2327;
+}
+
+/* Modal
+   ========================================================================== */
+.aot-modal {
+	position: fixed;
+	top: 0; left: 0;
+	width: 100%; height: 100%;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.aot-modal-overlay {
+	position: absolute;
+	top: 0; left: 0;
+	width: 100%; height: 100%;
+	background: rgba(0, 0, 0, 0.6);
+	backdrop-filter: blur(2px);
+}
+
+.aot-modal-content {
+	position: relative;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+	width: 90%;
+	max-width: 860px;
+	max-height: 90vh;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	animation: aotModalIn 0.2s ease;
+}
+
+.aot-modal-small { max-width: 420px; }
+
+@keyframes aotModalIn {
+	from { transform: scale(0.9) translateY(-20px); opacity: 0; }
+	to   { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.aot-modal-header {
+	background: #1d2327;
+	color: #fff;
+	padding: 16px 24px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-shrink: 0;
+}
+
+.aot-modal-header h2 {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 600;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.aot-modal-header h2 .dashicons {
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+	color: #f0f0f1;
+}
+
+.aot-modal-close {
+	background: none;
+	border: none;
+	color: #a7aaad;
+	font-size: 24px;
+	cursor: pointer;
+	line-height: 1;
+	padding: 0 4px;
+	transition: color 0.15s;
+}
+.aot-modal-close:hover { color: #fff; }
+
+.aot-modal-body {
+	padding: 24px;
+	overflow-y: auto;
+	flex: 1;
+}
+
+.aot-modal-footer {
+	padding: 16px 24px;
+	background: #f6f7f7;
+	border-top: 1px solid #c3c4c7;
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	flex-shrink: 0;
+}
+
+.aot-modal-desc {
+	margin: 0 0 16px;
+	color: #646970;
+	font-size: 14px;
+}
+
+.aot-btn-danger {
+	background: #d63638 !important;
+	border-color: #d63638 !important;
+	color: #fff !important;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.aot-btn-danger:hover {
+	background: #b32d2e !important;
+	border-color: #b32d2e !important;
+}
+.aot-btn-danger .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.aot-error-msg {
+	background: #fce4d6;
+	border: 1px solid #d63638;
+	border-radius: 4px;
+	color: #8a1c1c;
+	padding: 10px 14px;
+	margin-top: 12px;
+	font-size: 13px;
+}
+
+.aot-loading {
+	text-align: center;
+	padding: 40px;
+	color: #646970;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.aot-loading .spinner { float: none; margin: 0; }
+
+/* Password Field
+   ========================================================================== */
+.aot-password-field {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.aot-password-field input {
+	flex: 1;
+}
+
+.aot-toggle-password .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	vertical-align: middle;
+}
+
+/* Order Detail Modal
+   ========================================================================== */
+.aot-detail-header {
+	padding-bottom: 16px;
+	border-bottom: 1px solid #f0f0f1;
+	margin-bottom: 20px;
+}
+
+.aot-detail-meta {
+	display: flex;
+	gap: 16px;
+	flex-wrap: wrap;
+	align-items: center;
+	font-size: 14px;
+}
+
+.aot-detail-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.aot-detail-box {
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+	padding: 16px;
+}
+
+.aot-detail-box h3 {
+	margin: 0 0 12px;
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: #646970;
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: 8px;
+}
+
+.aot-detail-box table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+.aot-detail-box table th {
+	color: #646970;
+	font-weight: 500;
+	padding: 4px 8px 4px 0;
+	white-space: nowrap;
+	vertical-align: top;
+}
+
+.aot-detail-box table td {
+	padding: 4px 0;
+	color: #1d2327;
+}
+
+.aot-detail-box address {
+	font-style: normal;
+	line-height: 1.8;
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.aot-detail-box-danger {
+	border-color: #d63638;
+	background: #fef7f7;
+}
+
+.aot-detail-items h3,
+.aot-detail-notes h3 {
+	font-size: 14px;
+	font-weight: 600;
+	border-bottom: 2px solid #1d2327;
+	padding-bottom: 8px;
+	margin-bottom: 12px;
+}
+
+.aot-items-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+.aot-items-table th {
+	background: #f6f7f7;
+	padding: 8px 12px;
+	text-align: left;
+	border: 1px solid #e2e4e7;
+	font-weight: 600;
+	font-size: 12px;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.aot-items-table td {
+	padding: 8px 12px;
+	border: 1px solid #e2e4e7;
+	vertical-align: middle;
+}
+
+.aot-items-table .aot-row-subtotal td {
+	background: #f9f9f9;
+	color: #646970;
+}
+
+.aot-items-table .aot-row-total td {
+	background: #f0f0f1;
+	font-weight: 600;
+}
+
+.aot-detail-notes {
+	margin-top: 24px;
+}
+
+.aot-notes-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.aot-notes-list li {
+	background: #f6f7f7;
+	border-left: 3px solid #2271b1;
+	border-radius: 0 4px 4px 0;
+	padding: 10px 14px;
+}
+
+.aot-notes-list .aot-customer-note {
+	border-left-color: #00a32a;
+	background: #f0fbf2;
+}
+
+.aot-note-meta {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	margin-bottom: 6px;
+	font-size: 12px;
+	color: #646970;
+}
+
+.aot-note-by   { font-weight: 600; color: #1d2327; }
+.aot-note-content { font-size: 13px; color: #1d2327; }
+
+/* Settings Page
+   ========================================================================== */
+.aot-settings-section {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	padding: 24px;
+	margin-bottom: 20px;
+}
+
+.aot-settings-section h2 {
+	margin-top: 0;
+	margin-bottom: 16px;
+	font-size: 16px;
+	font-weight: 600;
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: 10px;
+}
+
+.aot-form-table th {
+	padding: 12px 16px 12px 0;
+	width: 220px;
+	vertical-align: middle;
+}
+
+.aot-form-table td {
+	padding: 10px 0;
+}
+
+.aot-form-table .description {
+	margin-top: 6px;
+	font-size: 13px;
+	color: #646970;
+}
+
+/* Toggle Switch
+   ========================================================================== */
+.aot-toggle {
+	display: inline-flex;
+	align-items: center;
+	cursor: pointer;
+	position: relative;
+}
+
+.aot-toggle input[type="checkbox"] {
+	opacity: 0;
+	width: 0;
+	height: 0;
+	position: absolute;
+}
+
+.aot-toggle-slider {
+	display: block;
+	width: 48px;
+	height: 26px;
+	background: #c3c4c7;
+	border-radius: 26px;
+	transition: background 0.2s;
+	position: relative;
+	flex-shrink: 0;
+}
+
+.aot-toggle-slider::after {
+	content: '';
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 20px;
+	height: 20px;
+	background: #fff;
+	border-radius: 50%;
+	transition: transform 0.2s;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.aot-toggle input:checked + .aot-toggle-slider {
+	background: #00a32a;
+}
+
+.aot-toggle input:checked + .aot-toggle-slider::after {
+	transform: translateX(22px);
+}
+
+/* Password Status
+   ========================================================================== */
+.aot-password-status {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 16px;
+	border-radius: 6px;
+	font-weight: 600;
+	margin-bottom: 20px;
+}
+
+.aot-password-set {
+	background: #d7f7c2;
+	color: #1a7a1a;
+	border: 1px solid #a3e088;
+}
+
+.aot-password-set .dashicons { color: #00a32a; font-size: 20px; width: 20px; height: 20px; }
+
+.aot-password-not-set {
+	background: #fce4d6;
+	color: #8a1c1c;
+	border: 1px solid #f5b7a0;
+}
+
+.aot-password-not-set .dashicons { color: #d63638; font-size: 20px; width: 20px; height: 20px; }
+
+/* Info Box
+   ========================================================================== */
+.aot-info-box {
+	background: #f0f6fc;
+	border-color: #72aee6;
+}
+
+.aot-info-box h3 {
+	margin: 0 0 12px;
+	color: #2271b1;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.aot-info-box h3 .dashicons { color: #2271b1; }
+
+.aot-info-box ol {
+	margin: 0;
+	padding-left: 20px;
+	line-height: 2;
+	color: #1d2327;
+}
+
+/* Plugin Info
+   ========================================================================== */
+.aot-plugin-info {
+	margin-top: 20px;
+	padding: 16px;
+	background: #f6f7f7;
+	border: 1px solid #e2e4e7;
+	border-radius: 4px;
+	color: #646970;
+	font-size: 13px;
+}
+
+.aot-plugin-info a { color: #2271b1; text-decoration: none; }
+.aot-plugin-info a:hover { text-decoration: underline; }
+
+/* Responsive
+   ========================================================================== */
+@media screen and (max-width: 782px) {
+	.aot-filter-row { flex-direction: column; }
+	.aot-filter-group { width: 100%; }
+	.aot-filter-search { min-width: unset; }
+	.aot-stats-bar { flex-direction: column; }
+	.aot-stat { min-width: unset; }
+	.aot-detail-grid { grid-template-columns: 1fr; }
+	.aot-modal-content { width: 95%; max-height: 95vh; }
+}
